@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Self-Assessment Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main navigation menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="html-basics.html">HTML Basics</a>
+        <a href="html5.html">HTML5</a>
+        <a href="concepts.html">Key Concepts</a>
+        <a href="references.html">References</a>
+        <a href="about.html">About</a>
+        <a href="quiz.html">Quiz</a>
+    </nav>
+
+    <!-- Main quiz content -->
+    <main>
+        <h1>HTML Self-Assessment Quiz</h1>
+
+        <p>
+            Test your knowledge of HTML, JavaScript, CSS, and web development
+            by completing the following ten questions.
+        </p>
+
+        <!-- Quiz Instructions -->
+<p>
+    You have 10 minutes to complete this quiz. The timer will begin after you start.
+    Each question is worth 1 point. A score of 7 out of 10
+    is required to pass the assessment.
+</p>
+<!-- Quiz countdown timer -->
+<!-- Button to begin the timed quiz -->
+<button type="button" id="startQuiz">Start Quiz</button>
+<p id="timer">Time remaining: 10:00</p>
+<!-- Quiz form -->
+<form id="quizForm">
+
+    
+<!-- Question 1: Fill in the blank -->
+<fieldset>
+    <legend>1. HTML stands for ______.</legend>
+
+    <label for="q1">Your answer:</label>
+    <input type="text" id="q1" name="q1">
+</fieldset>
+
+<!-- Question 2: Multiple choice -->
+<fieldset>
+    <legend>2. Who invented HTML?</legend>
+
+    <label>
+        <input type="radio" name="q2" value="a">
+        A. Greg Thompson
+    </label>
+
+    <label>
+        <input type="radio" name="q2" value="b">
+        B. Tim Berners-Lee
+    </label>
+
+    <label>
+        <input type="radio" name="q2" value="c">
+        C. Vint Cerf
+    </label>
+
+    <label>
+        <input type="radio" name="q2" value="d">
+        D. Charles Babbage
+    </label>
+</fieldset>
+
+<!-- Question 3: Multiple choice -->
+<fieldset>
+    <legend>3. An ____ is the foundational file that defines the structure and content of a webpage.</legend>
+
+    <label>
+        <input type="radio" name="q3" value="a">
+        A. Element
+    </label>
+
+    <label>
+        <input type="radio" name="q3" value="b">
+        B. Header
+    </label>
+
+    <label>
+        <input type="radio" name="q3" value="c">
+        C. HTML Document
+    </label>
+
+    <label>
+        <input type="radio" name="q3" value="d">
+        D. &lt;body&gt;
+    </label>
+</fieldset>
+
+
+    
+
+<!-- Question 4: Fill in the blank -->
+<fieldset>
+    <legend>4. You can use ____ to make code easier to read and interpret.</legend>
+
+    <label for="q4">Your answer:</label>
+    <input type="text" id="q4" name="q4">
+</fieldset>
+
+<!-- Question 5: Select all that apply -->
+<fieldset>
+    <legend>5. Select the statements that are correct about the advantages of HTML.</legend>
+
+    <label>
+        <input type="checkbox" name="q5" value="a">
+        A. It is very time consuming
+    </label>
+
+    <label>
+        <input type="checkbox" name="q5" value="b">
+        B. It is open source and free to use
+    </label>
+
+    <label>
+        <input type="checkbox" name="q5" value="c">
+        C. HTML cannot produce dynamic content by itself
+    </label>
+
+    <label>
+        <input type="checkbox" name="q5" value="d">
+        D. It is compatible across different platforms
+    </label>
+
+    <label>
+        <input type="checkbox" name="q5" value="e">
+        E. It can integrate with CSS or JavaScript
+    </label>
+</fieldset>
+
+<!-- Question 6: Multiple choice -->
+<fieldset>
+    <legend>6. An HTML element is:</legend>
+
+    <label>
+        <input type="radio" name="q6" value="a">
+        A. A set of rules and phrases put together to work correctly
+    </label>
+
+    <label>
+        <input type="radio" name="q6" value="b">
+        B. A building block of an HTML document that defines or structures content
+    </label>
+
+    <label>
+        <input type="radio" name="q6" value="c">
+        C. A way to identify different types of content
+    </label>
+
+    <label>
+        <input type="radio" name="q6" value="d">
+        D. A type of heading
+    </label>
+</fieldset>
+
+<!-- Question 7: True or false -->
+<fieldset>
+    <legend>7. True or false: CSS is used to control the layout and presentation of HTML documents.</legend>
+
+    <label>
+        <input type="radio" name="q7" value="true">
+        True
+    </label>
+
+    <label>
+        <input type="radio" name="q7" value="false">
+        False
+    </label>
+</fieldset>
+
+<!-- Question 8: Multiple choice -->
+<fieldset>
+    <legend>8. JavaScript enables users to:</legend>
+
+    <label>
+        <input type="radio" name="q8" value="a">
+        A. Manipulate HTML and CSS to create interactive webpages
+    </label>
+
+    <label>
+        <input type="radio" name="q8" value="b">
+        B. Control the presentation and layout of the site
+    </label>
+
+    <label>
+        <input type="radio" name="q8" value="c">
+        C. Make changes to the HTML code
+    </label>
+
+    <label>
+        <input type="radio" name="q8" value="d">
+        D. Delete the entire website if they want
+    </label>
+</fieldset>
+
+<!-- Question 9: Fill in the blank -->
+<fieldset>
+    <legend>9. A commonly used default filename for a website's homepage is ______.</legend>
+
+    <label for="q9">Your answer:</label>
+    <input type="text" id="q9" name="q9">
+</fieldset>
+
+<!-- Question 10: Select all that apply -->
+<fieldset>
+    <legend>10. Select all of the following that are examples of semantic HTML elements.</legend>
+
+    <label>
+        <input type="checkbox" name="q10" value="a">
+        A. &lt;header&gt;
+    </label>
+
+    <label>
+        <input type="checkbox" name="q10" value="b">
+        B. &lt;nav&gt;
+    </label>
+
+    <label>
+        <input type="checkbox" name="q10" value="c">
+        C. &lt;websitebody&gt;
+    </label>
+
+    <label>
+        <input type="checkbox" name="q10" value="d">
+        D. &lt;footer&gt;
+    </label>
+
+    <label>
+        <input type="checkbox" name="q10" value="e">
+        E. &lt;references&gt;
+    </label>
+</fieldset>
+<button type="submit">Submit Quiz</button>
+    <button type="reset">Reset Quiz</button>
+
+
+</form>
+
+<!-- Quiz results will appear here -->
+<div id="results"></div>
+
+    </main>
+
+    <!-- Page footer -->
+    <footer>
+        <p>
+            This website was created as a class project for IT 3203.
+            Visit the
+            <a href="https://ksuweb.github.io/IT3203/">IT 3203 class website</a>.
+        </p>
+    </footer>
+<script src="quiz.js"></script>
+</body>
+</html>

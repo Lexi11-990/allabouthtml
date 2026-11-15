@@ -2,14 +2,22 @@
    Main stylesheet for the HTML class project.
    This file controls the appearance of every page.
 */
-
+/* Website color variables */
+:root {
+    --background-color: #eef1e8;
+    --content-background: #faf9f4;
+    --primary-color: #71816a;
+    --text-color: #354236;
+    --border-color: #c4cdbb;
+    --hover-color: #586b52;
+}
 /* General page styling */
 body {
     font-family: "Trebuchet MS", Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #eef1e8;
-    color: #354236;
+    background-color: var(--background-color);
+color: var(--text-color);
     line-height: 1.6;
 }
 
@@ -17,10 +25,11 @@ body {
 nav {
     display: flex;
     justify-content: center;
-    gap: 25px;
-    background-color: #71816a;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: var(--primary-color);
     padding: 18px;
-    border-bottom: 3px solid #c4cdbb;
+    border-bottom: 3px solid var(--border-color);
 }
 
 /* Navigation links */
@@ -29,6 +38,7 @@ nav a {
     text-decoration: none;
     font-weight: bold;
     padding: 6px 10px;
+    display: inline-block;
 }
 
 /* Hover effect for navigation links */
@@ -42,7 +52,7 @@ main {
     max-width: 1000px;
     margin: 40px auto;
     padding: 40px;
-    background-color: #faf9f4;
+    background-color: var(--content-background);
     border: 1px solid #d5dccd;
     border-radius: 10px;
 }
@@ -82,7 +92,7 @@ footer {
     text-align: center;
     padding: 25px;
     margin-top: 40px;
-    background-color: #71816a;
+    background-color: var(--primary-color);
     color: #ffffff;
 }
 
@@ -116,7 +126,7 @@ td {
 
 /* Table header row */
 th {
-    background-color: #71816a;
+    background-color: var(--primary-color);
     color: #ffffff;
     font-weight: bold;
 }
@@ -134,4 +144,115 @@ tr:hover {
 .intro {
     font-size: 18px;
     line-height: 1.8;
+}
+/* Quiz question styling */
+#quizForm {
+    margin-top: 25px;
+}
+
+#quizForm fieldset {
+    background-color: var(--content-background);
+border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#quizForm legend {
+    color: #354236;
+    font-weight: bold;
+    padding: 0 8px;
+}
+/* Quiz answer choice styling */
+#quizForm label {
+    display: block;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+#quizForm input[type="text"] {
+    padding: 9px;
+    border: 1px solid #aab5a2;
+    border-radius: 5px;
+    margin-top: 8px;
+    font-size: 15px;
+    max-width: 100%;
+}
+
+#quizForm input[type="radio"],
+#quizForm input[type="checkbox"] {
+    margin-right: 8px;
+}
+/* Quiz timer styling */
+#timer {
+    background-color: #e1e8dc;
+    color: #354236;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 20px 0;
+    font-size: 18px;
+}
+/* Styling for all quiz buttons */
+#quizForm button,
+#startQuiz {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 20px;
+    margin: 15px 8px 15px 0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Darker green when hovering over quiz buttons */
+#quizForm button:hover,
+#startQuiz:hover {
+    background-color: var(--hover-color);
+}
+/* Quiz results styling */
+#results {
+    background-color: var(--content-background);
+border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+#results h2 {
+    color: var(--text-color);
+border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+#results h3 {
+    color: #586b52;
+}
+
+.question-result {
+    border-top: 1px solid #dce2d7;
+    padding: 10px 0;
+}
+/* Correct and incorrect quiz answers */
+.correct-answer {
+    color: #3f7045;
+    font-weight: bold;
+}
+
+.incorrect-answer {
+    color: #a34b4b;
+    font-weight: bold;
+}
+/* Subheadings on the HTML5 page */
+h3 {
+    font-size: 20px;
+    color: #586b52;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+/* Hide the quiz results box when it is empty */
+#results:empty {
+    display: none;
 }
