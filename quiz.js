@@ -246,7 +246,8 @@ results.innerHTML += `
         <div class="question-result">
             <p class="${result.correct ? 'correct-answer' : 'incorrect-answer'}">
                 Question ${result.question}:
-                ${result.correct ? "Correct" : "Incorrect"}
+${result.correct ? "Correct" : "Incorrect"}
+— Score: ${result.correct ? 1 : 0}/1
             </p>
             <p>Correct answer: ${result.correctAnswer}</p>
         </div>
@@ -256,9 +257,7 @@ results.innerHTML += `
 
 });
 
-// Reset the quiz and restart the timer
-quizForm.addEventListener("reset", function() {
-});
+
 // Reset the quiz
 quizForm.addEventListener("reset", function() {
 
