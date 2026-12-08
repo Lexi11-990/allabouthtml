@@ -100,9 +100,10 @@ footer {
 footer a {
     color: #f4f1e8;
 }
-/* HTML5 logo on the homepage */
+/* Responsive image styling */
 main img {
     width: 200px;
+    max-width: 100%;
     height: auto;
     display: block;
     margin: 20px auto;
@@ -256,6 +257,26 @@ h3 {
 #results:empty {
     display: none;
 }
+/* Style HTML source code examples */
+pre {
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 15px;
+    overflow-x: auto;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+code {
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+/* Prevent long hyperlinks from overflowing on smaller screens */
+main a {
+    overflow-wrap: anywhere;
+}
 /* Responsive design for tablets and smaller screens */
 @media screen and (max-width: 1024px) {
     main {
@@ -301,6 +322,24 @@ nav {
 nav a {
     text-align: center;
     padding: 12px;
-}        
+}   
+/* Adjust image size for smartphones */
+main img {
+    width: 150px;
+    margin: 15px auto;
+}     
     }
+/* Allow tables to scroll horizontally on smartphones */
+table {
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+/* Reduce table cell spacing on smartphones */
+th,
+td {
+    padding: 8px;
+    font-size: 14px;
+}    
 }

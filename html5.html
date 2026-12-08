@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Additional HTML Information</title>
+    <title>HTML5 and Modern Web Development</title>
 
     <!-- Connects this page to the shared CSS file -->
     <link rel="stylesheet" href="style.css">
@@ -28,17 +28,32 @@
     <!-- Main content -->
     <main>
 
-        <h1>Additional HTML Information</h1>
+        <h1>HTML5 and Modern Web Development</h1>
 
         <p>
             To start off, HTML5 is the modern version of HTML and introduced new features
             and elements that help developers create more organized and
             meaningful webpages.
         </p>
+<h2>Major Features of HTML5</h2>
 
+<p>
+    HTML5 introduced several improvements over earlier versions
+    of HTML. These improvements allow developers to create more
+    functional, accessible, and interactive websites with less
+    reliance on external plugins.
+</p>
+
+<ul>
+    <li><strong>Semantic elements:</strong> Provide more meaningful webpage structure.</li>
+    <li><strong>Multimedia support:</strong> Allows audio and video to be embedded directly into webpages.</li>
+    <li><strong>Improved forms:</strong> Introduces additional input types such as email, date, and number.</li>
+    <li><strong>Canvas:</strong> Allows developers to create graphics and animations using JavaScript.</li>
+    <li><strong>Simplified DOCTYPE:</strong> Makes the HTML document declaration shorter and easier to use.</li>
+</ul>
     <hr>
 
-        <h2>A Helpful Approach to HTML</h2>
+        <h2>Understanding Semantic HTML</h2>
 
         <p>
             To help developers and users better understand HTML, you can use Semantic HTML 
@@ -65,9 +80,47 @@
             accessibility, readability, and the overall structure of
             a website. It helps keep things simple!
         </p>
+        <h3>Benefits of Semantic HTML</h3>
+
+<ul>
+    <li>Helps screen readers understand the structure of a webpage.</li>
+    <li>Helps search engines interpret webpage content.</li>
+    <li>Makes source code easier for developers to read and maintain.</li>
+    <li>Provides meaningful structure instead of relying entirely on generic div elements.</li>
+</ul>
+
+<h3>Semantic HTML in This Website</h3>
+
+<p>
+    This website uses semantic elements throughout its pages.
+    The nav element contains the navigation menu, the main element
+    contains the primary content, and the footer element contains
+    information about the class project.
+</p>
+
+<h2>HTML5 Multimedia Support</h2>
+
+<p>
+    Before HTML5, websites often relied on external plugins to
+    play multimedia content. HTML5 introduced native audio and
+    video elements, allowing developers to embed multimedia
+    directly into webpages.
+</p>
+
+<h3>Example of an HTML5 Video Element</h3>
+
+<pre><code>&lt;video controls&gt;
+    &lt;source src="example.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+
+<p>
+    The video element creates a video player, while the controls
+    attribute provides playback controls such as play, pause,
+    and volume adjustment.
+</p>
 <hr>
-        <h1>Website Interactivity: JavaScript</h1>
-        <h2>What is JavaScript?</h2>
+        <h2>Website Interactivity: JavaScript</h2>
+        <h3>What is JavaScript?</h3>
 
         <p>JavaScript is a high-level programming language used for
            creating interactive content on webpages.
@@ -82,19 +135,81 @@
         <p>JavaScript works hand-in-hand with HTML and CSS to create aesthetically pleasing, functional webpages such as this one! In the next section, we will look at CSS!</p>
 <hr>
 
-        <h1>Cascading Style Sheets</h1>
-        <h2>What is CSS?</h2>
+        <h2>Cascading Style Sheets</h2>
+        <h3>What is CSS?</h3>
         <p>As previously mentioned, HTML is not usually used alone. It is commonly used with CSS and JavaScript. CSS stands for Cascading Style sheets and is used for controlling 
             the presentation and layout of HTML documents. With CSS, you can customize fonts, text size, text color, and various other visual aspects.
         </p>
-        <h2>How is CSS implemented?</h2>
+        <h3>How is CSS implemented?</h3>
         <p>There are a few different ways that you can implement CSS to HTML elements:</p>
         <ul>
-            <li>Inline: this method allows you to apply styles directly to HTML elements using the style element</li>
-            <li>Internal: this is another method of defining styles directly within HTML using the style element that is placced within the &lt;head&gt; section</li>   
-            <li>External: this method uses a separate file, called a CSS file, that contains all of the styling rules and is linked to the HTML code using &lt;link&gt;. This website uses this method!</li>
-        </ul>
+    <li>
+        <strong>Inline CSS:</strong> Applies styles directly to an
+        HTML element using the style attribute.
+    </li>
+    <li>
+        <strong>Internal CSS:</strong> Defines styling rules within
+        a style element located in the &lt;head&gt; section.
+    </li>
+    <li>
+        <strong>External CSS:</strong> Uses a separate CSS file
+        containing styling rules that is connected to an HTML
+        document using the &lt;link&gt; element. This website
+        uses this method!
+    </li>
+</ul>
+<hr>
 
+<h2>How HTML, CSS, and JavaScript Work Together</h2>
+
+<p>
+    Although each technology serves a different purpose, HTML,
+    CSS, and JavaScript work together to create complete and
+    functional websites.
+</p>
+
+<!-- Comparison of the three main web development technologies -->
+<table>
+    <tr>
+        <th>Technology</th>
+        <th>Primary Purpose</th>
+        <th>Example in This Website</th>
+    </tr>
+    <tr>
+        <td>HTML</td>
+        <td>Structure and content</td>
+        <td>Headings, paragraphs, and quiz questions</td>
+    </tr>
+    <tr>
+        <td>CSS</td>
+        <td>Appearance and layout</td>
+        <td>Colors, fonts, and responsive design</td>
+    </tr>
+    <tr>
+        <td>JavaScript</td>
+        <td>Functionality and interactivity</td>
+        <td>Quiz scoring, timer, and results</td>
+    </tr>
+</table>
+
+<h2>Limitations of HTML</h2>
+
+<p>
+    Although HTML is essential to web development, it has
+    limitations when used on its own.
+</p>
+
+<ul>
+    <li>HTML alone cannot perform complex calculations.</li>
+    <li>It has limited control over visual presentation without CSS.</li>
+    <li>It cannot independently implement complex interactive functionality.</li>
+    <li>It cannot independently process or store information in a database.</li>
+</ul>
+
+<p>
+    These limitations demonstrate why HTML is commonly combined
+    with other web development technologies.
+</p>
     </main>
 
     <!-- Class project notice -->
