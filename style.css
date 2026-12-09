@@ -311,7 +311,7 @@ nav {
 
     h3 {
         font-size: 18px;
-/* Creates a touch-friendly mobile navigation menu */
+/* Adjusts mobile navigation menu */
 nav {
     flex-direction: column;
     align-items: stretch;
